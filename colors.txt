@@ -1,6 +1,4 @@
 red
-blue
 green
-orange
 purple
 rainbow!!!
